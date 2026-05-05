@@ -27,6 +27,7 @@ rootProject.name = "MABL"
 include(":mabl")
 include(":sdk")
 include(":plugins:demo")
+include(":plugins:aeris-tts")
 include(":plugins:openai")
 include(":plugins:aipinsystem")
 include(":plugins:system")
